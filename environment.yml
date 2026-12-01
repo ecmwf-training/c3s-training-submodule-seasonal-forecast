@@ -1,8 +1,17 @@
+channels:
+  - conda-forge
 dependencies:
+  - python>=3.10
   - cdsapi
   - numpy
-  - netCDF4
+  - pandas
   - xarray
   - matplotlib
   - cartopy
+  - ipywidgets
+  - xskillscore
   - jupyterlab-myst
+  - pip
+  - pip:
+    - earthkit
+    - earthkit-meteo[scores]
